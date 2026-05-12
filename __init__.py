@@ -1,0 +1,1 @@
+"""Modulpakke for Yr temperaturprosjektet."""
