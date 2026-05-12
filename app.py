@@ -7,8 +7,8 @@ from datetime import datetime, timedelta, timezone
 from io import BytesIO
 
 from locations import LOCATIONS
-from src.yr_client import fetch_location_forecast, filter_timeseries, parse_temperature_timeseries
-from src.data_processor import build_dataframe, prepare_for_excel
+from yr_client import fetch_location_forecast, filter_timeseries, parse_temperature_timeseries
+from data_processor import build_dataframe, prepare_for_excel
 
 
 def _hex_to_rgb(hex_color):
